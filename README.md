@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard Caddy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-caddy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-caddy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-caddy?style=flat-square)](LICENSE.md)
+
 Caddy denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Writes every banned IP and `IPBlocklist` entry as a Caddyfile snippet (`client_ip` matcher + `abort`), so banned scanners are rejected by Caddy before they reach the app.
 
 ```caddyfile
